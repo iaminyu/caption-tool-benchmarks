@@ -1,0 +1,58 @@
+tool,phase,file_copy,seconds,counted,note
+Captions Generator,captions,base,<=11.8,no,timer missed the exact moment
+Captions Generator,captions,base (2nd time),6.06,no,same file seen twice
+Captions Generator,captions,run 6,2.75,yes,
+Captions Generator,captions,run 27,3.87,yes,
+Captions Generator,captions,run 30,3.47,yes,
+Captions Generator,captions,run 31,3.16,yes,
+Captions Generator,captions,run 32,3.04,yes,
+Captions Generator,captions,run 33,3.20,yes,
+Captions Generator,export,run 31,8.79,yes,1080p option (720p source); rendered in the browser; no watermark
+Captions Generator,export,run 32,6.92,yes,
+Captions Generator,export,run 33,6.66,yes,
+AutoSubtitles,captions,base (2nd time),7.64,no,same file seen twice
+AutoSubtitles,captions,run 7,8.24,yes,audio extracted in the browser then uploaded
+AutoSubtitles,export,base,7.4,yes,720p with watermark
+AutoSubtitles,export,run 7,9.6,yes,
+Descript,captions,run 14,15.6,yes,
+Descript,captions,run 21,15.2,yes,
+Descript,export,run 14,16.3,yes,local export; 720p with watermark
+Descript,export,run 21,17.7,yes,
+VEED,captions,base,<=26.6,yes,upload 5.3 + editor ~1.7 + transcription <=19.6 (end bracketed)
+VEED,captions,base (2nd time),2.0,no,transcription reused from the earlier upload of the same file
+VEED,captions,run 1,51.7,yes,upload 8.75 + editor 2.4 + transcription 40.6
+VEED,captions,run 10,13.9,yes,upload 2.8 + editor 5.7 + transcription 5.4
+VEED,export,base,24.9,yes,render 14.9 + download 10.0; 720p with watermark
+VEED,export,run 10,16.0,yes,render 14.7 + download 1.3
+Canva,captions,run 3,25.8,yes,upload 15.6 + generate 10.2
+Canva,captions,run 9,23.9,yes,upload 14.0 + generate 9.9
+Canva,export,run 3,26.2,yes,no watermark
+Canva,export,run 9,25.1,yes,
+CapCut,captions,run 4,19-45,no,end of processing missed
+CapCut,captions,run 5,19.9,yes,
+CapCut,captions,run 20,18.8,yes,
+CapCut,export,run 4,~135,no,test tab was in the background (Chrome slows background tabs)
+CapCut,export,run 5,42.6,yes,render 24.2 + auto-download 17.0 (57 MB); no watermark
+CapCut,export,run 20,53.4,yes,render 45.5 + auto-download 6.0
+Kapwing,captions,run 2,18.3,yes,"after ""Auto Subtitle""; upload runs in the background"
+Kapwing,captions,run 8,16.0,yes,
+Kapwing,captions,run 19,11.9,yes,
+Kapwing,captions,run 25,13.8,yes,
+Kapwing,export,run 2,~111,no,test tab was in the background
+Kapwing,export,run 8,~214,no,test tab was in the background
+Kapwing,export,run 19,62.0,yes,render 60.3 + download 1.7; watermark
+Kapwing,export,run 25,62.0,yes,render 60.3 + download 1.7 (download time from run 19)
+Clipchamp,captions,run 12,67.7,yes,"after ""Transcribe media""; the local import before it (a few seconds) is not timed"
+Clipchamp,captions,run 17,<=68.5,no,test tab was in the background
+Clipchamp,captions,run 18,67.4,yes,"after ""Transcribe media"""
+Clipchamp,export,run 12,12.9,yes,1080p; rendered in the browser; no watermark
+Clipchamp,export,run 18,11.7,yes,
+Happy Scribe,captions,run 15,,no,"landing-page upload widget stuck on ""Preparing your file"" for over 70 s"
+Happy Scribe,captions,run 16,~104,yes,upload ~7 + transcription 85-110 (status read by reloading)
+Happy Scribe,captions,run 23,<=60.5,yes,upload 6.8 + transcription <=53.6
+Happy Scribe,captions,run 24,~48,yes,upload 6.9 + transcription 37-45
+Happy Scribe,export,run 16,43.4,yes,watermark
+Happy Scribe,export,run 24,60.8,yes,
+Submagic,captions,run 13,19.7,yes,
+Submagic,captions,run 22,16.3,yes,
+Submagic,export,run 13,,no,"free account: ""Your video's ready — upgrade to export."""
