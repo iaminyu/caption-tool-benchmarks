@@ -1,0 +1,47 @@
+[
+ {
+  "from": "idle",
+  "to": "pick",
+  "seconds": 10.1,
+  "sent_bytes": 7725,
+  "test_tool_bytes": 4334,
+  "mac_bytes": 132640,
+  "remotes": []
+ },
+ {
+  "from": "pick",
+  "to": "dialog",
+  "seconds": 18.8,
+  "sent_bytes": 55173,
+  "test_tool_bytes": 15250,
+  "mac_bytes": 16363695,
+  "remotes": []
+ },
+ {
+  "from": "dialog",
+  "to": "confirm-click",
+  "seconds": 14.9,
+  "sent_bytes": 14885,
+  "test_tool_bytes": 7967,
+  "mac_bytes": 1827902,
+  "remotes": []
+ },
+ {
+  "from": "confirm-click",
+  "to": "redirected-home",
+  "seconds": 15.1,
+  "sent_bytes": 63106,
+  "test_tool_bytes": 33681,
+  "mac_bytes": 4716160,
+  "remotes": []
+ },
+ {
+  "from": "redirected-home",
+  "to": "end",
+  "seconds": 59.8,
+  "sent_bytes": 240330,
+  "test_tool_bytes": 115635,
+  "mac_bytes": 13544196,
+  "remotes": []
+ }
+]

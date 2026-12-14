@@ -1,0 +1,85 @@
+[
+ {
+  "from": "idle",
+  "to": "pick",
+  "seconds": 10.1,
+  "sent_bytes": 16453,
+  "test_tool_bytes": 38061,
+  "mac_bytes": 1243133,
+  "remotes": []
+ },
+ {
+  "from": "pick",
+  "to": "on-timeline",
+  "seconds": 29.3,
+  "sent_bytes": 233674,
+  "test_tool_bytes": 118453,
+  "mac_bytes": 8365562,
+  "remotes": [
+   {
+    "ip": "40.79.141.158",
+    "bytes": 78109,
+    "rdns": ""
+   }
+  ]
+ },
+ {
+  "from": "on-timeline",
+  "to": "transcribe-click",
+  "seconds": 45.8,
+  "sent_bytes": 490853,
+  "test_tool_bytes": 101415,
+  "mac_bytes": 20374407,
+  "remotes": [
+   {
+    "ip": "31.13.73.22",
+    "bytes": 79392,
+    "rdns": "xx-fbcdn-shv-01-dub4.fbcdn.net"
+   },
+   {
+    "ip": "31.13.73.2",
+    "bytes": 63103,
+    "rdns": "edge-dgw-shv-01-dub4.facebook.com"
+   }
+  ]
+ },
+ {
+  "from": "transcribe-click",
+  "to": "captions",
+  "seconds": 27.5,
+  "sent_bytes": 28479000,
+  "test_tool_bytes": 59750,
+  "mac_bytes": 42560608,
+  "remotes": [
+   {
+    "ip": "23.103.229.3",
+    "bytes": 27592736,
+    "rdns": ""
+   },
+   {
+    "ip": "104.18.0.65",
+    "bytes": 432342,
+    "rdns": ""
+   },
+   {
+    "ip": "40.79.141.158",
+    "bytes": 59339,
+    "rdns": ""
+   },
+   {
+    "ip": "20.190.169.27",
+    "bytes": 51105,
+    "rdns": ""
+   }
+  ]
+ },
+ {
+  "from": "captions",
+  "to": "end",
+  "seconds": 10.1,
+  "sent_bytes": 19296,
+  "test_tool_bytes": 1156,
+  "mac_bytes": 3361731,
+  "remotes": []
+ }
+]

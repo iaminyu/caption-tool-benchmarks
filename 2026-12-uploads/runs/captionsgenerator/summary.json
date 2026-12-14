@@ -1,0 +1,53 @@
+[
+ {
+  "from": "idle",
+  "to": "pick",
+  "seconds": 10.1,
+  "sent_bytes": 30624,
+  "test_tool_bytes": 152,
+  "mac_bytes": 45071,
+  "remotes": []
+ },
+ {
+  "from": "pick",
+  "to": "captions",
+  "seconds": 14.8,
+  "sent_bytes": 367329,
+  "test_tool_bytes": 896,
+  "mac_bytes": 13776449,
+  "remotes": [
+   {
+    "ip": "104.21.36.245",
+    "bytes": 351449,
+    "rdns": ""
+   }
+  ]
+ },
+ {
+  "from": "captions",
+  "to": "export-click",
+  "seconds": 5.3,
+  "sent_bytes": 4059,
+  "test_tool_bytes": 30071,
+  "mac_bytes": 1772522,
+  "remotes": []
+ },
+ {
+  "from": "export-click",
+  "to": "exported",
+  "seconds": 26.9,
+  "sent_bytes": 37050,
+  "test_tool_bytes": 33098,
+  "mac_bytes": 8249052,
+  "remotes": []
+ },
+ {
+  "from": "exported",
+  "to": "end",
+  "seconds": 10.1,
+  "sent_bytes": 37000,
+  "test_tool_bytes": 5085,
+  "mac_bytes": 1542025,
+  "remotes": []
+ }
+]

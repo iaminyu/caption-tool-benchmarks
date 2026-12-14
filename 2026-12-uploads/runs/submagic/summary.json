@@ -1,0 +1,40 @@
+[
+ {
+  "from": "idle",
+  "to": "pick",
+  "seconds": 10.1,
+  "sent_bytes": 10553,
+  "test_tool_bytes": 87074,
+  "mac_bytes": 2920788,
+  "remotes": []
+ },
+ {
+  "from": "pick",
+  "to": "captions",
+  "seconds": 36.9,
+  "sent_bytes": 11510513,
+  "test_tool_bytes": 24824,
+  "mac_bytes": 29410958,
+  "remotes": [
+   {
+    "ip": "172.64.66.1",
+    "bytes": 10555352,
+    "rdns": ""
+   },
+   {
+    "ip": "216.150.16.193",
+    "bytes": 682823,
+    "rdns": ""
+   }
+  ]
+ },
+ {
+  "from": "captions",
+  "to": "end",
+  "seconds": 10.1,
+  "sent_bytes": 10390,
+  "test_tool_bytes": 2252,
+  "mac_bytes": 1817824,
+  "remotes": []
+ }
+]
