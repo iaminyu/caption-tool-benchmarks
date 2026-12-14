@@ -1,0 +1,88 @@
+[
+ {
+  "from": "idle",
+  "to": "pick",
+  "seconds": 10.1,
+  "sent_bytes": 13846,
+  "test_tool_bytes": 2670,
+  "mac_bytes": 478300,
+  "remotes": []
+ },
+ {
+  "from": "pick",
+  "to": "dialog",
+  "seconds": 25.5,
+  "sent_bytes": 76822,
+  "test_tool_bytes": 16863,
+  "mac_bytes": 12307084,
+  "remotes": []
+ },
+ {
+  "from": "dialog",
+  "to": "options",
+  "seconds": 14.4,
+  "sent_bytes": 16869,
+  "test_tool_bytes": 10647,
+  "mac_bytes": 2407825,
+  "remotes": []
+ },
+ {
+  "from": "options",
+  "to": "confirm",
+  "seconds": 12.2,
+  "sent_bytes": 9522372,
+  "test_tool_bytes": 15271,
+  "mac_bytes": 12495414,
+  "remotes": [
+   {
+    "ip": "52.92.131.34",
+    "bytes": 9389091,
+    "rdns": "s3-us-west-2-r-w.amazonaws.com"
+   }
+  ]
+ },
+ {
+  "from": "confirm",
+  "to": "check1",
+  "seconds": 28.3,
+  "sent_bytes": 168796,
+  "test_tool_bytes": 18522,
+  "mac_bytes": 5574685,
+  "remotes": [
+   {
+    "ip": "51.8.207.171",
+    "bytes": 72831,
+    "rdns": ""
+   }
+  ]
+ },
+ {
+  "from": "check1",
+  "to": "captions",
+  "seconds": 19.1,
+  "sent_bytes": 22619,
+  "test_tool_bytes": 24704,
+  "mac_bytes": 1076512,
+  "remotes": []
+ },
+ {
+  "from": "captions",
+  "to": "end",
+  "seconds": 26.5,
+  "sent_bytes": 177585,
+  "test_tool_bytes": 2575,
+  "mac_bytes": 1233110,
+  "remotes": [
+   {
+    "ip": "45.60.13.206",
+    "bytes": 63080,
+    "rdns": ""
+   },
+   {
+    "ip": "16.15.35.43",
+    "bytes": 53340,
+    "rdns": ""
+   }
+  ]
+ }
+]

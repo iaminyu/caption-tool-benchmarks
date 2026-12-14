@@ -17,13 +17,13 @@ The video file itself was 9.3 MB.
 | AutoSubtitles | none | 1.35 MB | the sound track only (1.17 MB) | after the file was picked | Cloudflare |
 | Happy Scribe | free account | 9.63 MB | the whole video (9.38 MB) | before "Create subtitles" was clicked | Cloudflare |
 | VEED | none (guest) | 9.73 MB | the whole video (9.34 MB) | before "Auto-subtitle" was clicked | Google |
+| Zeemo | free account | 9.81 MB | the whole video (9.39 MB) | after "Confirm", which starts the captions | Amazon (S3, us-west-2) |
 | Kapwing | free account | 10.17 MB | the whole video (9.94 MB) | before "Auto subtitles" was clicked | Google |
 | CapCut (AI captions) | free account | 10.34 MB | the whole video (9.88 MB) | after the file was picked | Akamai |
 | Descript | free account | 11.41 MB | the whole video (10.80 MB) | after the file was picked | Google |
 | Submagic | trial account | 11.51 MB | the whole video (10.56 MB) | after the file was picked | Cloudflare |
 | Canva | free account | 11.78 MB | the whole video (11.59 MB) | before "Generate captions" could be clicked | Cloudflare |
 | Clipchamp | free account | 28 MB (two runs: 27.59 and 27.75 MB) | not the file as it is: about 3 times its size; see notes | only after "Transcribe media" was clicked | Microsoft |
-| Zeemo | – | not measured | after "Confirm" the site went back to its home page without uploading | – | – |
 
 "Sent to" is the owner of the address the bytes went to (whois). A tool may store files with a cloud
 provider, so this says where the data went, not who runs the service.
@@ -49,6 +49,10 @@ We did not export from the other tools.
   (10.56 MB). Not counted. The counted run used the normal "Upload file" box.
 - **OpenSubs** downloads a speech model the first time (that is incoming data, not counted) and took about
   3.5 minutes to make captions on our laptop.
+- **Zeemo**: picking the file and the two option dialogs sent 0.10 MB; the upload started when "Confirm"
+  was clicked. A first try earlier the same day (`runs/zeemo-blocked`) was not really signed in: after
+  "Confirm" the site went back to its home page and sent nothing. The counted run (`runs/zeemo`) used a
+  fresh copy of the clip after signing in again; making the captions used 3 of the account's 10 credits.
 - Signed-out Kapwing showed a sign-in box as soon as a file was picked and sent nothing.
 
 ## Method
