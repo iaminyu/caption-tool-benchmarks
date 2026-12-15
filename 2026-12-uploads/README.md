@@ -1,6 +1,6 @@
 # Upload test: what 12 AI caption tools send from your computer (December 14, 2026)
 
-Write-up: not published yet.
+Write-up: [Do caption generators upload your whole video? We tested 12 tools](https://captionsgenerator.app/blog/do-caption-generators-upload-your-video)
 
 Question: when you add captions to a video in your browser, does the tool upload your whole video?
 We watched the network traffic of Chrome while each tool made captions for the same 73-second video.
