@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Record what Chrome sends over the network, every 0.5 seconds, until stopped.
 
-Two sources each second:
+Two sources each sample:
 - macOS `nettop` for Chrome's network-service process (every tab, worker and service worker goes through it): bytes
   sent per open connection ("flows"). The run's total is the sum over these connections. (The process's own total
   drops when connections close, so it is not used.) Sampled every 0.5 s; only bytes a connection sends in its last
