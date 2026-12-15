@@ -7,8 +7,9 @@ We watched the network traffic of Chrome while each tool made captions for the s
 
 ## Results
 
-Megabytes Chrome sent from the moment we gave the tool the file until its captions were on screen.
-The video file itself was 9.3 MB.
+Megabytes Chrome sent from the moment we gave the tool the file until its captions were on screen
+(Kapwing and Happy Scribe made no captions: until their upload finished). The video file itself was 9.3 MB.
+Every connection that carried these bytes was to port 443 (HTTPS or QUIC), so all of it was encrypted.
 
 | Tool | Account used | Sent before captions | What that is | When the upload started | Sent to |
 |---|---|---|---|---|---|
@@ -16,14 +17,14 @@ The video file itself was 9.3 MB.
 | Captions Generator | none | 0.37 MB | the sound track only (0.35 MB) | after the file was picked | Cloudflare |
 | AutoSubtitles | none | 1.35 MB | the sound track only (1.17 MB) | after the file was picked | Cloudflare |
 | Happy Scribe | free account | 9.63 MB | the whole video (9.38 MB) | before "Create subtitles" was clicked | Cloudflare |
-| VEED | none (guest) | 9.73 MB | the whole video (9.34 MB) | before "Auto-subtitle" was clicked | Google |
+| VEED | none (guest) | 9.78 MB | the whole video (9.34 MB) | before "Auto-subtitle" was clicked | Google |
 | Zeemo | free account | 9.81 MB | the whole video (9.39 MB) | after "Confirm", which starts the captions | Amazon (S3, us-west-2) |
 | Kapwing | free account | 10.17 MB | the whole video (9.94 MB) | before "Auto subtitles" was clicked | Google |
 | CapCut (AI captions) | free account | 10.34 MB | the whole video (9.88 MB) | after the file was picked | Akamai |
 | Descript | free account | 11.41 MB | the whole video (10.80 MB) | after the file was picked | Google |
 | Submagic | trial account | 11.51 MB | the whole video (10.56 MB) | after the file was picked | Cloudflare |
-| Canva | free account | 11.78 MB | the whole video (11.59 MB) | before "Generate captions" could be clicked | Cloudflare |
-| Clipchamp | free account | 28 MB (two runs: 27.59 and 27.75 MB) | not the file as it is: about 3 times its size; see notes | only after "Transcribe media" was clicked | Microsoft |
+| Canva | free account | 11.98 MB | the whole video (11.59 MB) | before "Generate captions" could be clicked | Cloudflare |
+| Clipchamp | free account | 28–29 MB (two runs: 28.08 and 29.20 MB; 27.59 and 27.75 MB of it to Microsoft) | not the file as it is: about 3 times its size; see notes | only after "Transcribe media" was clicked | Microsoft |
 
 "Sent to" is the owner of the address the bytes went to (whois). A tool may store files with a cloud
 provider, so this says where the data went, not who runs the service.
@@ -36,7 +37,7 @@ We did not export from the other tools.
 ## Notes
 
 - **Clipchamp**: importing the video sent nothing (0.11–0.23 MB of page traffic). After "Transcribe media"
-  it sent about 28 MB to a Microsoft address, twice with fresh copies of the clip. The upload came from a
+  it sent about 28 MB to a Microsoft address (27.59 and 27.75 MB; 28.08 and 29.20 MB in all from file pick to captions), twice with fresh copies of the clip. The upload came from a
   background worker, so the page's request list did not show it, and we could not see what it contained.
   We only report the size.
 - **CapCut remembered a file**: our first CapCut run used a file byte-for-byte identical to one this
