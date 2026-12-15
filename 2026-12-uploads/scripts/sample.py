@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Record what Chrome sends over the network, once a second, until stopped.
+"""Record what Chrome sends over the network, every 0.5 seconds, until stopped.
 
 Two sources each second:
 - macOS `nettop` for Chrome's network-service process (every tab, worker and service worker goes through it): bytes

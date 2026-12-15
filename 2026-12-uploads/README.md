@@ -50,10 +50,12 @@ We did not export from the other tools.
   (10.56 MB). Not counted. The counted run used the normal "Upload file" box.
 - **OpenSubs** downloads a speech model the first time (that is incoming data, not counted) and took about
   3.5 minutes to make captions on our laptop.
-- **Zeemo**: picking the file and the two option dialogs sent 0.10 MB; the upload started when "Confirm"
+- **Zeemo**: picking the file and the two option dialogs sent 0.09 MB; the upload started when "Confirm"
   was clicked. A first try earlier the same day (`runs/zeemo-blocked`) was not really signed in: after
   "Confirm" the site went back to its home page and sent nothing. The counted run (`runs/zeemo`) used a
   fresh copy of the clip after signing in again; making the captions used 3 of the account's 10 credits.
+  The `confirm` mark in `runs/zeemo/marks.jsonl` was set by hand a few seconds after the click, so in the
+  log the S3 upload starts just before that mark (and after `options`).
 - Signed-out Kapwing showed a sign-in box as soon as a file was picked and sent nothing.
 
 ## Method
@@ -79,6 +81,10 @@ We did not export from the other tools.
   temporary file field and a drop on their drop area (Clipchamp) or their own file field (Descript).
 
 ## Files
+
+The totals in `summary.json` were computed by `scripts/analyze.py` from the full logs, which also hold the
+whole-Mac counter and every other Chrome connection. Those are not published, so the trimmed logs below show each
+tool connection but cannot reproduce the totals exactly.
 
 - `runs/<tool>/marks.jsonl`: the time of each step.
 - `runs/<tool>/summary.json`: per step, Chrome's total, the extension's traffic, and every address that got more
