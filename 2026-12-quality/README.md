@@ -28,6 +28,7 @@ The uploaded clips add up to 134.3 MB per minute (about 18 Mbps).
 
 - `scores/summary.csv`: per clip and tool: mean VMAF, mean of the worst 5% of frames, mean luma PSNR, file size.
 - `scores/per-frame.csv`: VMAF and PSNR of every scored frame.
+- `scores/control-per-frame.csv`: the same for the control encodes (see the last method note).
 - `scripts/`: how the clips were made and scored (ffmpeg with libvmaf). The exported videos are not included.
 
 ## Clips (NASA, public domain; NASA does not endorse any tool here)
@@ -43,4 +44,4 @@ The uploaded clips add up to 134.3 MB per minute (about 18 Mbps).
 - Captions Generator: scores and the 53.7 MB come from the live site with a Pro account, because the free watermark covers the whole frame. The free files (68.7 MB) come from the site's own export code run locally. Its 1080p export settings were improved earlier the same day.
 - CapCut: its caption tool puts landscape video on a 9:16 canvas, so clips 1 and 2 were exported from the full editor. For clip 2 the editor marked auto captions as a Pro feature, so that file has no captions.
 - OpenSubs: the clip 3 file carries the captions of clip 2. This does not touch the scored area.
-- Control, clips 2 and 3 encoded with ffmpeg `h264_videotoolbox`: about 6 Mbps 95.0 / 93.6, 18 to 19 Mbps 97.7 / 97.6.
+- Control, clips 2 and 3 without captions, `ffmpeg -i clip.mp4 -an -c:v h264_videotoolbox -profile:v high -b:v 6M` (or `19M`) `-g 60`: about 6 Mbps 95.0 / 93.6, 18 to 19 Mbps 97.7 / 97.6.
