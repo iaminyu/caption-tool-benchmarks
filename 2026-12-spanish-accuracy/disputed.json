@@ -1,0 +1,143 @@
+{
+ "_note": "Places where Gemini 4 Neon (two runs) heard something other than the published transcript both times AND the whisper-1 text also differs from the transcript there. In the second score the published wording or any wording listed after it counts as right. The key is never changed. Fixed before any tested tool was run. No human has checked the audio.",
+ "1-taxi-chile": [
+  [
+   "claro estaban instalando sirenas",
+   "claro están instalando sirenas"
+  ],
+  [
+   "hablaron por el problema de accidentes",
+   "hablaban por el problema de las sirenas",
+   "hablaron por el problema de las sirenas"
+  ],
+  [
+   "y estaban hablándolo",
+   "estaban hablando"
+  ],
+  [
+   "edificios estaban instalando",
+   "edificios están instalando"
+  ],
+  [
+   "ya instalados",
+   "ya instaladas"
+  ],
+  [
+   "en total eran",
+   "el total eran"
+  ],
+  [
+   "quién sabe",
+   "qué desastre"
+  ]
+ ],
+ "2-street-cuba": [
+  [
+   "una cosa de esa",
+   "una cosa así"
+  ],
+  [
+   "afiliarte a la asociación hermanos",
+   "afiliarte a asociación de hermanos",
+   "afiliarte a la asociación de hermanos"
+  ],
+  [
+   "pero nos estuvo",
+   "pero él nos estuvo"
+  ]
+ ],
+ "3-fast-argentina": [
+  [
+   "quice minutos",
+   "quince minutos"
+  ],
+  [
+   "pero que vos fuiste",
+   "porque vos fuiste"
+  ],
+  [
+   "o sea que me tenía que levantar",
+   "o sea me tenía que despertar",
+   "o sea me tenía que levantar",
+   "o sea que me tenía que despertar"
+  ],
+  [
+   "como que mi cabeza",
+   "como mi cabeza"
+  ]
+ ],
+ "4-four-people-mexico": [
+  [
+   "se tiene que quedar",
+   "se tienen que quedar"
+  ],
+  [
+   "te puedes queda con",
+   "te puedes quedar con"
+  ],
+  [
+   "yo creo sí",
+   "yo creo que sí"
+  ],
+  [
+   "en el casa",
+   "en el"
+  ]
+ ],
+ "5-three-people-colombia": [
+  [
+   "la gente es muy trabajando no le da",
+   "la gente ni trabajando le da",
+   "la gente ni trabajando no le da"
+  ],
+  [
+   "porque están trabajando",
+   "porque está trabajando"
+  ],
+  [
+   "comer y merendar",
+   "comer merendar"
+  ],
+  [
+   "eso te iba a decir eso",
+   "de hecho te iba a decir eso"
+  ],
+  [
+   "adulto o eres anciano",
+   "adulto cuando eres anciano"
+  ],
+  [
+   "me sigue picándome",
+   "pero me sigue picando",
+   "me sigue picando"
+  ],
+  [
+   "ya está bueno anda está dando la sajasa dicen que",
+   "te pilla ven ya te pillé me está dando la sajasa y viste que"
+  ]
+ ],
+ "6-group-spain": [
+  [
+   "no puedo yo no puedo",
+   "no puedo ya no puedo"
+  ],
+  [
+   "que da jaime morir",
+   "que da morir"
+  ]
+ ],
+ "7-loud-music-argentina": [
+  [
+   "dos madejitas sí ya te",
+   "dos ovillitos así ya te"
+  ],
+  [
+   "hacés cosas",
+   "hacé cosas"
+  ],
+  [
+   "este del arroz combinado este",
+   "este del arro"
+  ]
+ ]
+}
